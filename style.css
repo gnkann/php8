@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; max-width: 900px; margin: 40px auto; padding: 0 16px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 24px; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+th { background: #f4f4f4; }
+label { display: block; margin-top: 8px; }
+input[type=text], input[type=number] { padding: 6px; width: 100%; max-width: 360px; box-sizing: border-box; }
+form.inline { display: inline; }
+.msg-ok { color: #27ae60; font-weight: bold; }
+.msg-error { color: #c0392b; font-weight: bold; }
+.status-out { color: #c0392b; }
